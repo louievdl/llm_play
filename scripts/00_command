@@ -1,0 +1,56 @@
+# 20261218 download large language models for use in curating papers or reading graphs
+
+# check out local machine capabilities (Ubuntu 26.04 LTS on older machine with 32GB RAM and 4GB VRAM Nvidia graphics card)
+nvidia-smi
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.196.07             Driver Version: 580.196.07     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Quadro P2000                   Off |   00000000:01:00.0 Off |                  N/A |
+| N/A   33C    P8            N/A  /   26W |       2MiB /   4096MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
+# set persistent mode
+sudo nvidia-smi -pm 1
+
+
+# get software components
+mamba activate hface_models # an environment originally built for machine vision/learning models from hugging face.
+pip install ollama pydantic openai
+pip install matplotlib pillow numpy pymupdf opencv-python # for handling pdfs
+
+# install Ollama (auto-detects Quadro P2000 + CUDA 13.0)
+#curl -fsSL https://ollama.com | sh
+curl -fsSL https://ollama.com/install.sh -o install_ollama.sh && chmod +x install_ollama.sh && ./install_ollama.sh
+
+# pull vision model (~6 GB) and text model (~20 GB)
+ollama pull qwen3-vl:8b    # Vision model for reading graph labels/subregions (~6 GB)
+ollama pull qwen3:32b      # Text model for Methods/Results synthesis (~20GB, or ~9.5 GB for qwen3:14b if 32b is too sluggish)
+
+# turn off flash attention to avoid using too many resources
+sudo systemctl edit ollama.service
+# add these lines at the very top...
+#[Service]
+#Environment="OLLAMA_FLASH_ATTENTION=0"
+
+# disabling flash wasn't enough. ollama still crashes, run by cpu only
+sudo systemctl edit ollama.service
+#added this
+#Environment="CUDA_VISIBLE_DEVICES="
+
+# restart service
+sudo systemctl daemon-reload
+sudo systemctl restart ollama
+
+# try a terminal chat session
+ollama run qwen3:32b
+
+#while answering a query, top in another window:
+#    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+# 840933 ollama    20   0   20.1g  18.3g  17.3g R 574.3  60.0  86:52.97 llama-server
+
+

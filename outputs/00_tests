@@ -1,0 +1,157 @@
+ollama run qwen3:32b
+
+
+>>> When you "look up some sources", do you do internet searches?
+Thinking...
+Okay, the user is asking if I perform internet searches when I "look up some sources." Let me start by understanding their question. They want to know whether my process involves actually searching online for information, like a human would.
+
+First, I should clarify that as an AI, I don't access the internet in real-time. My training data is up to a certain date (2023), so my knowledge is static. When I provide information, I rely on the data I was trained on, not current web searches. 
+
+The user might be curious about the reliability of my responses. They could be concerned that if I don't do internet searches, my information might be outdated or incorrect. I need to address that by explaining how my knowledge is generated and maintained.
+
+I should mention that my training data includes a vast amount of text from various sources, which allows me to reference historical documents, religious texts, academic papers, and more. However, I can't access new information beyond my training cutoff. It's important to highlight the limitations to 
+set accurate expectations.
+
+The user might also be interested in how I handle specific queries, like the one about Scottish Presbyterianism. Since I can't perform real-time searches, I have to rely on the data I have. If the answer isn't in my training data, I might not know it, which is why I sometimes ask for clarification 
+or mention that I can't provide up-to-date information.
+
+I need to make sure my response is clear and helpful. Maybe the user is testing my capabilities or wants to understand the methodology behind my answers. I should reassure them that while I don't browse the internet, my knowledge is comprehensive within the scope of my training. Also, I should 
+invite them to ask follow-up questions if they need more details.
+
+Another point to consider is the user's potential need for the most current information. If they require up-to-date data, I should advise them to consult other sources or provide a date range for my knowledge. This helps them understand the context of my responses.
+
+In summary, my response should clarify that I don't perform internet searches, explain how my knowledge is derived from training data, outline the limitations, and reassure the user about the reliability of the information I provide based on that data.
+...done thinking.
+
+No, I do not perform internet searches or access live data. My knowledge is derived entirely from the training data I was provided during my development, which includes a vast amount of text from books, articles, historical documents, and other sources up until **October 2023**. When I "look up 
+sources" in my responses, I am drawing from this pre-existing database of information rather than consulting the internet in real time. 
+
+This means my answers are based on **static, historical knowledge** and may not reflect the most up-to-date developments, debates, or scholarly opinions beyond my training cutoff. If you need information that requires real-time data (e.g., current events, recent academic studies, or specific 
+organizational details), I recommend consulting the internet or specialized resources. Let me know if you'd like help navigating how to find such information!
+
+
+
+>>> Do you chat only, or is there a way I can ask you to look at a bitmap graph?
+Thinking...
+Okay, the user is asking if I can look at a bitmap graph. Let me start by recalling my capabilities. I know I can't process or analyze images directly because I don't have access to visual data. My training is text-based, so I rely on the information provided through text.
+
+First, I need to confirm that I can't process images. The user might have a graph or image they want analyzed, but since I can't view images, I need to explain that. However, maybe they can describe the graph in detail. I should let them know I can't analyze the image but can help if they describe 
+it. 
+
+I should also consider the user's possible intent. They might not realize the limitations and are looking for image analysis. I need to make sure my response is helpful and guides them toward providing textual information. Maybe they can share the data in the graph as numbers or a description, and I 
+can help with that. 
+
+I should mention that if they can describe the graph's elements, like axes, data points, trends, etc., I can assist in interpreting it. That way, they still get help even without image processing. Also, I should keep the tone friendly and encouraging to make them feel supported. 
+
+I need to check if there's any misunderstanding in their question. They mentioned a "bitmap graph," which could be a chart or any visual data. Confirming that I can't process images but can help with descriptions is key. 
+
+Finally, I should summarize that while I can't process images, I'm here to help with any textual information they can provide. That way, the user knows how to proceed and feels assisted despite the limitations.
+...done thinking.
+
+I cannot directly process or analyze **bitmap images, graphs, or visual data** (like charts, photos, or diagrams) because I operate solely on **text-based input**. My training and capabilities are limited to understanding and generating text. However, if you can **describe the content of the graph 
+in detail** (e.g., axes, data points, trends, labels), I can help you interpret or analyze the **descriptive information** you provide. For example:
+
+- If you describe a line graph showing "temperature vs. time," I can discuss trends or correlations.
+- If you explain the structure of a bitmap file (e.g., pixel dimensions, color depth), I can explain technical details.
+
+If you need help analyzing an image, you would need to:
+1. Describe it in text (e.g., "The graph shows a red line increasing from 0 to 100 over 10 units of time").
+2. Use tools like OCR (Optical Character Recognition) to extract text from the image and share the results.
+
+Let me know how I can assist! 😊
+
+
+
+>>> /set nothink
+Set 'nothink' mode.
+>>> If I give you a URL, can you read the webpage, or would I have to screen-scrape it and give you the words only? Could you read an XML version of a scientific paper that I downloaded from Pubmed Central and accurately report, say, what mutants were being studied? And then in a second query, could you d
+... istil what phenotypes had been observed in each mutant?
+Great questions! Let me clarify what I *can* and *cannot* do with regard to reading content from the web or scientific documents like XML files from PubMed Central.
+
+---
+
+### ✅ **What I *can* do:**
+
+#### 1. **Analyze text you provide**
+If you **copy and paste the text** of a webpage, scientific paper, or an XML file (as long as it's in plain text), I **can analyze it** and help you:
+
+- Identify key mutants or experimental conditions.
+- Summarize phenotypes or results.
+- Extract data or structure complex information.
+- Compare findings across sections.
+
+#### 2. **Work with XML or structured text**
+If you provide the **text content of an XML file** (e.g., from PubMed Central), I can parse through it and extract information, such as:
+
+- **Mutants studied** (e.g., "knockout of gene A", "overexpression of gene B").
+- **Phenotypes observed** (e.g., "reduced viability", "delayed flowering").
+- **Experimental methods** or **genetic background**.
+- **Key findings** and **conclusions**.
+
+I can even help you **structure the information** into a table or summary, based on the data you provide.
+
+---
+
+### ❌ **What I *cannot* do:**
+
+#### 1. **Visit URLs or read webpages directly**
+I **cannot access the internet**, open URLs, or read webpages in real time. So if you give me a link like:
+
+> https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1234567/
+
+I **cannot click it or read the content**. You would need to:
+
+- **Download the article** as a PDF or XML.
+- **Copy and paste the text** into your message (or summarize it).
+- Or use a tool to **extract the text** and send it to me.
+
+#### 2. **Process binary or image files directly**
+I cannot open or interpret **PDFs**, **XML files**, **images**, or **bitmaps directly**. I can only process **plain text**.
+
+However, if you can **copy the text content of an XML file** or **use a text extraction tool** (like `xml2` in R, `lxml` in Python, or online converters), and then paste the **relevant text** into your query, I can help you work through it.
+
+---
+
+### ✅ **Example Workflow:**
+
+1. **You download an XML file from PubMed Central.**
+2. **You copy the text (e.g., the `<title>`, `<abstract>`, `<results>`, etc.)** into a message.
+3. **I analyze it** and tell you what mutants were studied.
+4. **In a second message**, you can ask me to summarize the phenotypes observed in each mutant.
+
+---
+
+### 🧠 Summary:
+
+| Task | Can I do it? | Notes |
+|------|--------------|-------|
+| Visit a URL | ❌ No | I cannot access the web. |
+| Read text you paste | ✅ Yes | I can analyze and summarize. |
+| Read an XML file you paste | ✅ Yes | I can parse and extract data. |
+| Understand scientific mutants/phenotypes | ✅ Yes | If the text is provided. |
+| Process PDF/XML files directly | ❌ No | I work only with text input. |
+
+---
+
+If you're working with a scientific paper and need help distilling mutants and phenotypes, feel free to copy and paste the relevant sections, and I’ll help you break it down!
+
+
+
+
+>>> /?
+Available Commands:
+  /set            Set session variables
+  /show           Show model information
+  /load <model>   Load a session or model
+  /save <model>   Save your current session
+  /clear          Clear session context
+  /bye            Exit
+  /?, /help       Help for a command
+  /? shortcuts    Help for keyboard shortcuts
+
+Use """ to begin a multi-line message.
+
+>>> /bye
+## note, '/set nothink' turns off thinking. Even so, with a slightly complicated question it took **19 minutes** to answer on a Dell Precision laptop. (~1 token, which equates to a word or part of a word, output per second)
+
+
